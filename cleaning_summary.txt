@@ -1,0 +1,70 @@
+Cleaning summary for Netflix dataset
+
+{
+  "initial_shape": [
+    16000,
+    18
+  ],
+  "final_shape": [
+    16000,
+    22
+  ],
+  "duplicates_removed": 0,
+  "columns_dropped": [
+    "duration"
+  ],
+  "imputation_rules": {
+    "numeric": "median",
+    "categorical": "mode (or 'Unknown' if no mode available)"
+  },
+  "outlier_treatment": "IQR capping applied to numeric columns",
+  "outlier_report_sample": {
+    "show_id": {
+      "before_min": 189.0,
+      "before_max": 1440471.0,
+      "after_min": 189.0,
+      "after_max": 1440471.0
+    },
+    "rating_score": {
+      "before_min": 0.0,
+      "before_max": 10.0,
+      "after_min": 3.615499999999999,
+      "after_max": 8.9075
+    },
+    "popularity": {
+      "before_min": 3.86,
+      "before_max": 3876.006,
+      "after_min": 3.86,
+      "after_max": 31.580125000000002
+    },
+    "vote_count": {
+      "before_min": 0.0,
+      "before_max": 37119.0,
+      "after_min": 0.0,
+      "after_max": 975.5
+    },
+    "vote_average": {
+      "before_min": 0.0,
+      "before_max": 10.0,
+      "after_min": 3.615499999999999,
+      "after_max": 8.9075
+    }
+  },
+  "missing_values_after": {
+    "show_id": 0,
+    "type": 0,
+    "title": 0,
+    "director": 0,
+    "cast": 0,
+    "country": 0,
+    "date_added": 0,
+    "release_year": 0,
+    "rating_score": 0,
+    "genres": 0,
+    "language": 0,
+    "description": 0,
+    "popularity": 0,
+    "vote_count": 0,
+    "vote_average": 0
+  }
+}
